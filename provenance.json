@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-3gpp",
   "workflow": "Crawler",
-  "run_id": "47149757604",
+  "run_id": "47432901239",
   "run_attempt": "1",
-  "source_revision": "e9ae1a37e386d89d67c16099c0a1674d6367b1da",
+  "source_revision": "888509cab7764bfce432c5b8f8533c69d41f6ab9",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-03T16:29:10Z"
+  "crawled_at": "2026-12-04T22:03:15Z"
 }
