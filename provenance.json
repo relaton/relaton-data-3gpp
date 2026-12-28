@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-3gpp",
   "workflow": "Crawler",
-  "run_id": "51837682465",
+  "run_id": "52410380622",
   "run_attempt": "1",
-  "source_revision": "486b1c2951fcb24e5e2497c6f65d962f764da78b",
+  "source_revision": "4977dd9b2f3c5d87fc65db9ec227708a5ec7af66",
   "crawler": "bundle exec relaton-fetch 3gpp",
-  "crawled_at": "2026-12-25T19:53:45Z"
+  "crawled_at": "2026-12-28T23:49:24Z"
 }

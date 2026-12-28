@@ -12,7 +12,7 @@
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 1,
-    "files_written": 89225
+    "files_written": 0
   },
   "timings": {},
   "upstream_errors": {},
@@ -23,14 +23,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-25T19:39:39+00:00",
-  "finished_at": "2026-12-25T19:53:43+00:00",
-  "duration_seconds": 844.138,
+  "started_at": "2026-12-28T23:42:39+00:00",
+  "finished_at": "2026-12-28T23:49:23+00:00",
+  "duration_seconds": 404.565,
   "version": 1,
   "dataset": "3gpp",
   "repository": "relaton/relaton-data-3gpp",
-  "run_id": "51837682465",
-  "source_revision": "486b1c2951fcb24e5e2497c6f65d962f764da78b",
+  "run_id": "52410380622",
+  "source_revision": "4977dd9b2f3c5d87fc65db9ec227708a5ec7af66",
   "options": {
     "output": ".",
     "limit": null,
